@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic page setup -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaFlow — A modern landing page built with HTML, CSS, and vanilla JavaScript.">
+  <title>NovaFlow — Build Something Beautiful</title>
+
+  <!-- Link our stylesheet (keeps HTML clean and easy to read) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <!-- Logo / brand name -->
+      <a href="#home" class="nav__logo">Nova<span>Flow</span></a>
+
+      <!-- Mobile menu button (hamburger) — shown only on small screens -->
+      <button
+        class="nav__toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <!-- Navigation links -->
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#features" class="nav__link">Features</a></li>
+        <li><a href="#pricing" class="nav__link">Pricing</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li>
+          <!-- CTA button in the nav -->
+          <button type="button" class="btn btn--primary btn--small" data-action="signup">
+            Get Started
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+      <div class="hero__bg"></div>
+      <div class="container hero__content">
+        <p class="hero__badge">✨ Now in public beta</p>
+        <h1 class="hero__title">
+          Ship your ideas<br>
+          <span class="gradient-text">faster than ever</span>
+        </h1>
+        <p class="hero__description">
+          NovaFlow helps teams design, build, and launch beautiful products —
+          without the complexity. Simple tools. Real results.
+        </p>
+        <div class="hero__buttons">
+          <!-- Primary CTA — opens signup modal -->
+          <button type="button" class="btn btn--primary btn--large" data-action="signup">
+            Start Free Trial
+          </button>
+          <!-- Secondary CTA — scrolls to features -->
+          <button type="button" class="btn btn--outline btn--large" data-scroll="#features">
+            See How It Works
+          </button>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <strong>12k+</strong>
+            <span>Active users</span>
+          </div>
+          <div class="stat">
+            <strong>99.9%</strong>
+            <span>Uptime</span>
+          </div>
+          <div class="stat">
+            <strong>4.9★</strong>
+            <span>User rating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FEATURES SECTION ========== -->
+    <section class="features section" id="features">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Everything you need</h2>
+          <p class="section__subtitle">
+            Powerful features wrapped in a simple interface anyone can use.
+          </p>
+        </div>
+
+        <div class="features__grid">
+          <!-- Each card is a feature block -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">⚡</div>
+            <h3>Lightning Fast</h3>
+            <p>Optimized performance so your pages load in milliseconds, not seconds.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">📱</div>
+            <h3>Mobile First</h3>
+            <p>Looks stunning on every screen size — phone, tablet, or desktop.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🔒</div>
+            <h3>Secure by Default</h3>
+            <p>Enterprise-grade security built in from day one. No extra setup.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🎨</div>
+            <h3>Beautiful Themes</h3>
+            <p>Pick from dozens of pre-made themes or customize every detail yourself.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">📊</div>
+            <h3>Real-time Analytics</h3>
+            <p>Track visitors, conversions, and growth with a live dashboard.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🤝</div>
+            <h3>Team Collaboration</h3>
+            <p>Invite your team, assign roles, and work together in real time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PRICING SECTION ========== -->
+    <section class="pricing section" id="pricing">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Simple, honest pricing</h2>
+          <p class="section__subtitle">No hidden fees. Cancel anytime.</p>
+        </div>
+
+        <div class="pricing__grid">
+          <!-- Starter plan -->
+          <article class="pricing-card">
+            <h3>Starter</h3>
+            <p class="pricing-card__price">
+              <span class="pricing-card__amount">$0</span>
+              <span class="pricing-card__period">/month</span>
+            </p>
+            <ul class="pricing-card__features">
+              <li>1 project</li>
+              <li>Basic analytics</li>
+              <li>Community support</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--full" data-action="signup" data-plan="starter">
+              Get Started Free
+            </button>
+          </article>
+
+          <!-- Pro plan (highlighted as "most popular") -->
+          <article class="pricing-card pricing-card--featured">
+            <span class="pricing-card__badge">Most Popular</span>
+            <h3>Pro</h3>
+            <p class="pricing-card__price">
+              <span class="pricing-card__amount">$19</span>
+              <span class="pricing-card__period">/month</span>
+            </p>
+            <ul class="pricing-card__features">
+              <li>Unlimited projects</li>
+              <li>Advanced analytics</li>
+              <li>Priority support</li>
+              <li>Custom domains</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--full" data-action="signup" data-plan="pro">
+              Start Pro Trial
+            </button>
+          </article>
+
+          <!-- Enterprise plan -->
+          <article class="pricing-card">
+            <h3>Enterprise</h3>
+            <p class="pricing-card__price">
+              <span class="pricing-card__amount">$49</span>
+              <span class="pricing-card__period">/month</span>
+            </p>
+            <ul class="pricing-card__features">
+              <li>Everything in Pro</li>
+              <li>SSO &amp; SAML</li>
+              <li>Dedicated manager</li>
+              <li>SLA guarantee</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--full" data-action="contact" data-plan="enterprise">
+              Contact Sales
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT / CTA SECTION ========== -->
+    <section class="cta section" id="contact">
+      <div class="container cta__box">
+        <h2 class="cta__title">Ready to get started?</h2>
+        <p class="cta__text">Join thousands of creators building with NovaFlow today.</p>
+
+        <!-- Simple contact form (handled by JavaScript) -->
+        <form class="cta__form" id="contact-form" novalidate>
+          <input
+            type="email"
+            name="email"
+            class="cta__input"
+            placeholder="Enter your email"
+            required
+            aria-label="Email address"
+          >
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+        <p class="cta__message" id="form-message" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 NovaFlow. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer__links">
+        <button type="button" class="footer__link" data-scroll="#features">Features</button>
+        <button type="button" class="footer__link" data-scroll="#pricing">Pricing</button>
+        <button type="button" class="footer__link" data-action="signup">Sign Up</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== MODAL (popup for sign-up) ========== -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+      <button type="button" class="modal__close" data-close-modal aria-label="Close dialog">&times;</button>
+      <h2 id="modal-title">Create your account</h2>
+      <p class="modal__subtitle" id="modal-subtitle">Start your free trial — no credit card required.</p>
+
+      <form class="modal__form" id="signup-form" novalidate>
+        <label class="form-label" for="signup-name">Full name</label>
+        <input type="text" id="signup-name" name="name" class="form-input" required placeholder="Jane Doe">
+
+        <label class="form-label" for="signup-email">Email</label>
+        <input type="email" id="signup-email" name="email" class="form-input" required placeholder="you@example.com">
+
+        <button type="submit" class="btn btn--primary btn--full">Create Account</button>
+      </form>
+      <p class="modal__message" id="modal-message" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- Link our JavaScript file at the end of body (best practice for performance) -->
+  <script src="script.js"></script>
+</body>
+</html>
